@@ -1,4 +1,4 @@
-**Developer API**1
+**Developer API**
 
 The latest development release of Residence includes a Developer API in the form of the ability to add and act upon your own flags, as well as support for some custom Bukkit events. I will try to provide additional help in the forum thread to anyone making a Residence addon. Also, if you need a API function for your plugin that Residence doesn't currently provide, post it in the main Residence forum thread and I will try to add it.
 You can locate the download files on the Download page.

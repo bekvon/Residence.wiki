@@ -11,9 +11,9 @@
 **Selection Commands**
 * **/res select [x y z]** - select a cuboid area to protect, using either the selection tool (wooden axe by default) or specifying X, Y, and Z as a distance on those axes from the center point where you are standing ("10 5 10" would select an area 21 wide x 11 high x 21 long.
 * **/res select chunk** - Select a whole chunk for protection.
-* **/res select expand [amount]** - Expand selection in direction your looking.
+* **/res select expand [amount]** - Expand selection in direction you're looking.
 * **/res select size** - show selected area size
-* **/res select shift [amount]** - Shift selection in direction your looking.
+* **/res select shift [amount]** - Shift selection in direction you're looking.
 * **/res select vert** - expand selection from sky to bedrock
 * **/res select worldedit** - use an area defined by WorldEdit
 
@@ -28,7 +28,7 @@
 * **/res area list [residence]** - list areas within a residence
 * **/res area listall [residence]** - list areas and their coordinates for a residence
 * **/res current** - show residence you're currently in (since 2.3.3)
-* **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one your standing in.
+* **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one you're standing in.
 * **/res list** - list residences you own
 * **/res listall** - list all residences
 * **/res limits** - list all important limitations
@@ -48,14 +48,14 @@
 * **/res default [residence]** - Restores residence to default flags.
 * **/res give [residence] [player]** - Gives residence to another player. Player must be online and you have to own the residence.
 * **/res lists** - Predefined residence permission lists, do '/res lists' for details.
-* **/res message [residence] [enter/leave] [message]** - sets a enter or leave area message. You can ommit <residence> to use the one your standing in.
+* **/res message [residence] [enter/leave] [message]** - sets a enter or leave area message. You can ommit <residence> to use the one you're standing in.
 * **/res message [residence] remove [enter/leave]** - removes a enter or leave message.
 * **/res mirror [source] [target]** - mirrors permissions from one residence to another. You must be owner of both to do this.
 * **/res rename [OldName] [NewName]** - Rename a residence. For subzones, OldName must the the full name(parent.subzone), while NewName is only the new name.
 * **/res renamearea [residence] [OldName] [NewName]** - Rename a physical area attached to a residence.
 * **/res tp [residence]** - teleport to a location
 * **/res tpset** - set the teleport location in your residence.
-* **/res unstuck** - moves you outside the protected area your in
+* **/res unstuck** - moves you outside the protected area you're in
 
 **Market / Economy Commands**
 * **/res lease [renew/cost] [residence]** - renew / show cost of renewing a residence. Cost only applies if using iConomy.
